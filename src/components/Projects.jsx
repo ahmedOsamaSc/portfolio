@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import landioImage from "../assets/projects/landioImage.png";
+import myStoreImage from "../assets/projects/myStoreImage.png";
 const projects = [
   {
     title: "Landioo",
@@ -9,6 +10,22 @@ const projects = [
     image: landioImage,
     demo: "https://ahmedosamasc.github.io/Landioo/",
     github: "https://github.com/ahmedOsamaSc/Landioo",
+  },
+  {
+    title: "MyStore",
+    description:
+      "A responsive e-commerce web application with authentication, product browsing, search, filtering, sorting, and a persistent shopping cart.",
+    technologies: [
+      "React",
+      "React Router",
+      "TanStack Query",
+      "Zustand",
+      "Tailwind CSS",
+      "shadcn/ui",
+    ],
+    image: myStoreImage,
+    demo: "https://mystore-cocu1ql8i-no-ab5d.vercel.app/",
+    github: "https://github.com/ahmedOsamaSc/MyStore",
   },
 ];
 const Projects = () => {
