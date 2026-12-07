@@ -38,6 +38,13 @@ const Hero = () => {
               >
                 Contact Me
               </a>
+              <a
+                href={`${import.meta.env.BASE_URL}Ahmed_Osama_CV.pdf`}
+                download="Ahmed_Osama_CV.pdf"
+                className="inline-flex h-11 items-center justify-center rounded-md border border-primary px-6 text-sm font-medium text-primary transition-all duration-300 hover:-translate-y-1 hover:bg-primary/10 hover:shadow-md"
+              >
+                Download CV
+              </a>
             </div>
 
             {/* Social Links */}
