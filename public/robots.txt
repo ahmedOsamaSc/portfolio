@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahmedosamasc.github.io/portfolio/sitemap.xml
+Sitemap: https://portfolio-alpha-taupe-61.vercel.app/sitemap.xml
